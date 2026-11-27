@@ -1,7 +1,9 @@
 """The Printer Finally Answers — one line, 110 characters.
 
 Deterministic: writes the same fixed text on every run, stdlib only,
-no network, no randomness, no time dependence.
+no network, no randomness, no time dependence. The line answers all
+three prompts at once — jams, error codes, thumps — in the printer's
+counted-sheets voice, and lands its twist on manners.
 """
 
 from pathlib import Path
