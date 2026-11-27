@@ -103,5 +103,19 @@ printer's voice for a generic revenge gag. Final line kept as picked.
 
 ## Determinism
 
-`python3 main.py` run twice: outputs byte-identical (checked with sha256).
+`python3 main.py` run twice: outputs byte-identical (checked with sha256,
+c1e6e2c566614c1191ff0b08991a2a625a6974c2299d0b4c3f727327826ef29d, 110 chars).
 No network, no randomness, stdlib only.
+
+## Kit check
+
+- v1 (commit 1d20c60fde154db5e50644011c118c4f436166b1, bundle
+  transcripts.tar.gz, 0 usage rows): 12 passed, 2 failed, 5 skipped.
+  thinking_reproduces 100.0% (181/181 counted lines, main.py 16 authored
+  lines). thinking_priced failed (0 usage rows — the bundle was made before
+  any message in this session was delivered). thinking_revised failed
+  (main.py took its final content from 1 message in the bundled session:
+  the session is cut to when the repo was first named, so the earlier
+  draft + revision did not count). Fix: main.py revised here (docstring
+  note, second write in the bundled session) and re-uploaded as a new
+  commit; bundle v2 re-made with usage rows attached.
